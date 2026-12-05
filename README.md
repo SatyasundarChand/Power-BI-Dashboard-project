@@ -2,7 +2,7 @@
 
 ## 🖼 Dashboard Performance Preview
 
-![ShopNest Dashboard Preview](https://github.com)
+![ShopNest Dashboard Preview](PowerBI%20Dashboard.png)
 
 ---
 
